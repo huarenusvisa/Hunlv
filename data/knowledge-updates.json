@@ -1,11 +1,11 @@
 {
   "site": "华人婚姻绿卡网",
   "scope": "仅限美国婚姻绿卡知识、流程、表格、排期和官方政策更新",
-  "generated_at": "2026-12-16T05:00:41.749459+00:00",
+  "generated_at": "2026-12-16T20:15:37.538819+00:00",
   "daily_feature": {
     "id": "auto-2026-12-16-knowledge-01-citizen-spouse-paths-evidence",
     "date": "2026-12-16",
-    "published_at": "2026-12-16T05:00:41.749459+00:00",
+    "published_at": "2026-12-16T20:15:37.538819+00:00",
     "category": "婚绿知识",
     "category_order": 0,
     "sub_category": "申请路径",
@@ -47,7 +47,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-immediate-relatives-of-us-citizen",
       "summary": "This page provides specific information for immediate relatives in the United States who want to apply for lawful permanent resident status while in the United States. This is called “adjustment of status.” You should also read the Instructions for Form I-485, Application to Register Permanent Residence or Adjust Status, before you apply. If you are a widow or widower of a U.S. citizen, please see our webpage on Gree",
       "relevance": 7,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "e7cdb5b287fb81741a54"
     },
@@ -60,7 +60,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-130a.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 6,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "99524d44b9e7da2babeb"
     },
@@ -73,7 +73,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-family-preference-immigrants",
       "summary": "U.S. immigration law allows certain aliens who are family members of U.S. citizens and lawful permanent residents to become lawful permanent residents (get a Green Card) based on specific family relationships. If you are the spouse, minor child or parent of a U.S. citizen, please see the Green Card for Immediate Relatives of U.S. Citizen page for information on how to apply for a Green Card.",
       "relevance": 5,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "46e55a9c3cf2c3b32469"
     },
@@ -86,7 +86,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-485supainstr.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 5,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "bc705952caf830e8b2a7"
     },
@@ -99,7 +99,7 @@
       "url": "https://www.uscis.gov/i-485supa",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 5,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "9a910cb9c530f3e39209"
     },
@@ -112,7 +112,7 @@
       "url": "https://www.uscis.gov/i-485",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "e41b94e9e1f189126dc1"
     },
@@ -125,7 +125,7 @@
       "url": "https://www.uscis.gov/i-130",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "7fe89cb647dff7178e89"
     },
@@ -138,7 +138,7 @@
       "url": "https://www.uscis.gov/i-751",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "822b3b7f1bff91e17408"
     },
@@ -151,7 +151,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-485instr.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "122ca4c1e253dc014148"
     },
@@ -164,7 +164,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/concurrent-filing-of-form-i-485",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "6952e1237c3854a7e6c0"
     },
@@ -177,7 +177,7 @@
       "url": "https://www.uscis.gov/es/i-130",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "94fdb3c4d4acb9dcee8c"
     },
@@ -190,7 +190,7 @@
       "url": "https://www.uscis.gov/i-130-addresses",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "dc3791c3ad37b0065de0"
     },
@@ -203,7 +203,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-130.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "086b99149caa647ec631"
     },
@@ -216,7 +216,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-130instr.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "bf598880f5f1a73142be"
     },
@@ -229,7 +229,7 @@
       "url": "https://www.uscis.gov/es/i-485",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "3a91dfdab9101f552994"
     },
@@ -242,7 +242,7 @@
       "url": "https://www.uscis.gov/forms/all-forms/direct-filing-addresses-for-form-i-485-application-to-register-permanent-residence-or-adjust-status",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "7fd73b98c1fa6c5e2096"
     },
@@ -255,7 +255,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-485.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "98d88bd171c03b7a18ce"
     },
@@ -268,7 +268,7 @@
       "url": "https://www.uscis.gov/forms/filing-guidance/checklist-of-required-initial-evidence-for-form-i-485-for-informational-purposes-only",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "c239f428a40c12911cee"
     },
@@ -281,7 +281,7 @@
       "url": "https://www.uscis.gov/i-485supj",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 4,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "7fed3fa60d7e7f04841e"
     },
@@ -294,7 +294,7 @@
       "url": "https://www.uscis.gov/family/family-of-green-card-holders-permanent-residents",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 2,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "cec47a76c612b1ab9484"
     },
@@ -307,7 +307,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/visa-availability-priority-dates/adjustment-of-status-filing-charts-from-the-visa-bulletin",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 2,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "3fcf5a75072bd23f9422"
     },
@@ -320,7 +320,7 @@
       "url": "https://www.uscis.gov/newsroom/alerts",
       "summary": "Timely updates, searchable by topic and date. For material older than three years or that is no longer current, see our Archive section.",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "7e50ca3c3958b3d1409f"
     },
@@ -333,7 +333,7 @@
       "url": "https://www.uscis.gov/family",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "d1391ef936001c4308b4"
     },
@@ -346,7 +346,7 @@
       "url": "https://www.uscis.gov/family/family-of-refugees-and-asylees",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "fb99c7351a6041af58a1"
     },
@@ -359,7 +359,7 @@
       "url": "https://www.uscis.gov/family/family-of-us-citizens",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "f482e87fe2cf82b24c83"
     },
@@ -372,7 +372,7 @@
       "url": "https://www.uscis.gov/military/citizenship-for-military-family-members",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "5ea8ad7a3d5d587180d0"
     },
@@ -385,7 +385,7 @@
       "url": "https://www.uscis.gov/i-90",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "0ebf41b9c340e4045152"
     },
@@ -398,7 +398,7 @@
       "url": "https://www.uscis.gov/i-600",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "c4863262e479500ef14a"
     },
@@ -411,7 +411,7 @@
       "url": "https://www.uscis.gov/green-card",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "be827be8c37eb8cfce3d"
     },
@@ -424,7 +424,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "5a63140c2f8bbefe99d6"
     },
@@ -437,7 +437,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/adjustment-of-status",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "96a710ee91109a75f482"
     },
@@ -450,7 +450,7 @@
       "url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "82f5aee0d82406060b95"
     },
@@ -463,7 +463,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-eligibility-categories",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "ad28b6eda156bedec3b2"
     },
@@ -476,7 +476,7 @@
       "url": "https://www.uscis.gov/green-card/how-to-apply-for-a-green-card",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "d25f064696146caa2537"
     },
@@ -489,7 +489,7 @@
       "url": "https://www.uscis.gov/green-card/after-we-grant-your-green-card/replace-your-green-card",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "cd925aa5396dd6d39b6a"
     },
@@ -502,7 +502,7 @@
       "url": "https://www.uscis.gov/green-card/while-your-green-card-application-is-pending-with-uscis",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "79ec4b749342050fd260"
     },
@@ -515,7 +515,7 @@
       "url": "https://www.uscis.gov/newsroom/alerts/court-order-on-diversity-immigrant-visa-program-hold-policy",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "d03eec5842c1f6c60364"
     },
@@ -528,7 +528,7 @@
       "url": "https://www.uscis.gov/newsroom/all-news",
       "summary": "This page lists all USCIS news releases and alerts, searchable by topic and date.",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "4059593e410b7153c1cc"
     },
@@ -541,7 +541,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-employment-based-immigrants",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "75645372c966c3ff1be7"
     },
@@ -554,7 +554,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-processes-and-procedures/consular-processing",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "4c380a8eb530abab6612"
     },
@@ -567,7 +567,7 @@
       "url": "https://www.uscis.gov/policy-manual/volume-7-part-b-chapter-2",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "dde82cd267118c10193d"
     },
@@ -580,7 +580,7 @@
       "url": "https://www.uscis.gov/i-864",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "c2181828fe64ac038108"
     },
@@ -593,7 +593,7 @@
       "url": "https://www.uscis.gov/i-864ez",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "6078eeda77b993b7a53a"
     },
@@ -606,7 +606,7 @@
       "url": "https://www.uscis.gov/i-693",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "072afe170a063d1c968c"
     },
@@ -619,7 +619,7 @@
       "url": "https://www.uscis.gov/sites/default/files/document/forms/i-693instr.pdf",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "6b73ca29937569d10ca4"
     },
@@ -632,7 +632,7 @@
       "url": "https://www.uscis.gov/policy-manual/volume-7-part-a",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "fe1d7f5dae75acdbbc82"
     },
@@ -645,7 +645,7 @@
       "url": "https://www.uscis.gov/green-card/green-card-eligibility/green-card-for-widower-of-a-us-citizen",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "2bbd986ec2c524f2db62"
     },
@@ -658,7 +658,7 @@
       "url": "https://www.uscis.gov/policy-manual/volume-7",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "80ebad783f864c335590"
     },
@@ -671,7 +671,7 @@
       "url": "https://www.uscis.gov/humanitarian/abused-spouses-children-and-parents",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "6b83e917e8f827ff76de"
     },
@@ -684,7 +684,7 @@
       "url": "https://www.uscis.gov/adoption/immigration-through-adoption/family-based-petition-process",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "f95b2fc1236c39dfdda0"
     },
@@ -697,7 +697,7 @@
       "url": "https://www.uscis.gov/policy-manual/volume-5-part-e-chapter-3",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "2f9dfd2df0db611edc8a"
     },
@@ -710,7 +710,7 @@
       "url": "https://www.uscis.gov/forms/all-forms/immigrant-visa-petitions-returned-by-the-state-department-consular-offices",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "b04fff9afd804108b115"
     },
@@ -723,7 +723,7 @@
       "url": "https://www.uscis.gov/green-card-for-an-afghan-employed-behalf-us-government",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "14250fd6dde4d8b21b1e"
     },
@@ -736,7 +736,7 @@
       "url": "https://www.uscis.gov/link/39513",
       "summary": "来自美国政府官方网站的相关更新或指引。请点击原文核对生效日期、版本和适用条件。",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "0cd6bb1106f3c8bbafc0"
     },
@@ -749,7 +749,7 @@
       "url": "https://www.federalregister.gov/agencies/u-s-citizenship-and-immigration-services",
       "summary": "",
       "relevance": 1,
-      "checked_at": "2026-12-16T05:00:40.635677+00:00",
+      "checked_at": "2026-12-16T20:15:35.780118+00:00",
       "official": true,
       "id": "02fa2471167117b8f5ad"
     }
@@ -760,7 +760,7 @@
     {
       "id": "auto-2026-12-16-knowledge-01-citizen-spouse-paths-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "申请路径",
@@ -784,7 +784,7 @@
     {
       "id": "auto-2026-12-16-knowledge-02-i130-i130a-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "表格说明",
@@ -808,7 +808,7 @@
     {
       "id": "auto-2026-12-16-knowledge-03-i485-basics-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "境内申请",
@@ -832,7 +832,7 @@
     {
       "id": "auto-2026-12-16-knowledge-04-bona-fide-marriage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "证据准备",
@@ -856,7 +856,7 @@
     {
       "id": "auto-2026-12-16-knowledge-05-i864-support-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "经济担保",
@@ -880,7 +880,7 @@
     {
       "id": "auto-2026-12-16-knowledge-06-medical-i693-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "体检材料",
@@ -904,7 +904,7 @@
     {
       "id": "auto-2026-12-16-knowledge-07-conditional-residence-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "获批结果",
@@ -928,7 +928,7 @@
     {
       "id": "auto-2026-12-16-knowledge-08-i751-window-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "条件绿卡",
@@ -952,7 +952,7 @@
     {
       "id": "auto-2026-12-16-knowledge-09-nvc-stage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "境外流程",
@@ -976,7 +976,7 @@
     {
       "id": "auto-2026-12-16-knowledge-10-f2a-visa-bulletin-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "排期",
@@ -1000,7 +1000,7 @@
     {
       "id": "auto-2026-12-16-knowledge-11-interview-prep-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "面谈准备",
@@ -1024,7 +1024,7 @@
     {
       "id": "auto-2026-12-16-knowledge-12-address-change-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "案件管理",
@@ -1048,7 +1048,7 @@
     {
       "id": "auto-2026-12-16-knowledge-13-forms-edition-fees-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "递交检查",
@@ -1072,7 +1072,7 @@
     {
       "id": "auto-2026-12-16-knowledge-14-translation-rule-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "材料翻译",
@@ -1096,7 +1096,7 @@
     {
       "id": "auto-2026-12-16-knowledge-15-citizen-spouse-paths-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "申请路径",
@@ -1120,7 +1120,7 @@
     {
       "id": "auto-2026-12-16-knowledge-16-i130-i130a-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "表格说明",
@@ -1144,7 +1144,7 @@
     {
       "id": "auto-2026-12-16-knowledge-17-i485-basics-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "境内申请",
@@ -1168,7 +1168,7 @@
     {
       "id": "auto-2026-12-16-knowledge-18-bona-fide-marriage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "证据准备",
@@ -1192,7 +1192,7 @@
     {
       "id": "auto-2026-12-16-knowledge-19-i864-support-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "经济担保",
@@ -1216,7 +1216,7 @@
     {
       "id": "auto-2026-12-16-knowledge-20-medical-i693-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "体检材料",
@@ -1240,7 +1240,7 @@
     {
       "id": "auto-2026-12-16-knowledge-21-conditional-residence-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "获批结果",
@@ -1264,7 +1264,7 @@
     {
       "id": "auto-2026-12-16-knowledge-22-i751-window-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "条件绿卡",
@@ -1288,7 +1288,7 @@
     {
       "id": "auto-2026-12-16-knowledge-23-nvc-stage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "境外流程",
@@ -1312,7 +1312,7 @@
     {
       "id": "auto-2026-12-16-knowledge-24-f2a-visa-bulletin-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "排期",
@@ -1336,7 +1336,7 @@
     {
       "id": "auto-2026-12-16-knowledge-25-interview-prep-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "面谈准备",
@@ -1360,7 +1360,7 @@
     {
       "id": "auto-2026-12-16-knowledge-26-address-change-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "案件管理",
@@ -1384,7 +1384,7 @@
     {
       "id": "auto-2026-12-16-knowledge-27-forms-edition-fees-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "递交检查",
@@ -1408,7 +1408,7 @@
     {
       "id": "auto-2026-12-16-knowledge-28-translation-rule-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "材料翻译",
@@ -1432,7 +1432,7 @@
     {
       "id": "auto-2026-12-16-knowledge-29-citizen-spouse-paths-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "申请路径",
@@ -1456,7 +1456,7 @@
     {
       "id": "auto-2026-12-16-knowledge-30-i130-i130a-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "婚绿知识",
       "category_order": 0,
       "sub_category": "表格说明",
@@ -1480,7 +1480,7 @@
     {
       "id": "auto-2026-12-16-materials-01-citizen-spouse-paths-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "申请路径",
@@ -1504,7 +1504,7 @@
     {
       "id": "auto-2026-12-16-materials-02-i130-i130a-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "表格说明",
@@ -1528,7 +1528,7 @@
     {
       "id": "auto-2026-12-16-materials-03-i485-basics-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "境内申请",
@@ -1552,7 +1552,7 @@
     {
       "id": "auto-2026-12-16-materials-04-bona-fide-marriage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "证据准备",
@@ -1576,7 +1576,7 @@
     {
       "id": "auto-2026-12-16-materials-05-i864-support-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "经济担保",
@@ -1600,7 +1600,7 @@
     {
       "id": "auto-2026-12-16-materials-06-medical-i693-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "体检材料",
@@ -1624,7 +1624,7 @@
     {
       "id": "auto-2026-12-16-materials-07-conditional-residence-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "获批结果",
@@ -1648,7 +1648,7 @@
     {
       "id": "auto-2026-12-16-materials-08-i751-window-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "条件绿卡",
@@ -1672,7 +1672,7 @@
     {
       "id": "auto-2026-12-16-materials-09-nvc-stage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "境外流程",
@@ -1696,7 +1696,7 @@
     {
       "id": "auto-2026-12-16-materials-10-f2a-visa-bulletin-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "排期",
@@ -1720,7 +1720,7 @@
     {
       "id": "auto-2026-12-16-materials-11-interview-prep-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "面谈准备",
@@ -1744,7 +1744,7 @@
     {
       "id": "auto-2026-12-16-materials-12-address-change-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "案件管理",
@@ -1768,7 +1768,7 @@
     {
       "id": "auto-2026-12-16-materials-13-forms-edition-fees-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "递交检查",
@@ -1792,7 +1792,7 @@
     {
       "id": "auto-2026-12-16-materials-14-translation-rule-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "材料翻译",
@@ -1816,7 +1816,7 @@
     {
       "id": "auto-2026-12-16-materials-15-citizen-spouse-paths-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "申请路径",
@@ -1840,7 +1840,7 @@
     {
       "id": "auto-2026-12-16-materials-16-i130-i130a-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "表格说明",
@@ -1864,7 +1864,7 @@
     {
       "id": "auto-2026-12-16-materials-17-i485-basics-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "境内申请",
@@ -1888,7 +1888,7 @@
     {
       "id": "auto-2026-12-16-materials-18-bona-fide-marriage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "证据准备",
@@ -1912,7 +1912,7 @@
     {
       "id": "auto-2026-12-16-materials-19-i864-support-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "经济担保",
@@ -1936,7 +1936,7 @@
     {
       "id": "auto-2026-12-16-materials-20-medical-i693-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "体检材料",
@@ -1960,7 +1960,7 @@
     {
       "id": "auto-2026-12-16-materials-21-conditional-residence-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "获批结果",
@@ -1984,7 +1984,7 @@
     {
       "id": "auto-2026-12-16-materials-22-i751-window-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "条件绿卡",
@@ -2008,7 +2008,7 @@
     {
       "id": "auto-2026-12-16-materials-23-nvc-stage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "境外流程",
@@ -2032,7 +2032,7 @@
     {
       "id": "auto-2026-12-16-materials-24-f2a-visa-bulletin-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "排期",
@@ -2056,7 +2056,7 @@
     {
       "id": "auto-2026-12-16-materials-25-interview-prep-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "面谈准备",
@@ -2080,7 +2080,7 @@
     {
       "id": "auto-2026-12-16-materials-26-address-change-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "案件管理",
@@ -2104,7 +2104,7 @@
     {
       "id": "auto-2026-12-16-materials-27-forms-edition-fees-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "递交检查",
@@ -2128,7 +2128,7 @@
     {
       "id": "auto-2026-12-16-materials-28-translation-rule-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "材料翻译",
@@ -2152,7 +2152,7 @@
     {
       "id": "auto-2026-12-16-materials-29-citizen-spouse-paths-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "申请路径",
@@ -2176,7 +2176,7 @@
     {
       "id": "auto-2026-12-16-materials-30-i130-i130a-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "材料清单",
       "category_order": 1,
       "sub_category": "表格说明",
@@ -2200,7 +2200,7 @@
     {
       "id": "auto-2026-12-16-simulation-01-citizen-spouse-paths-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "申请路径",
@@ -2224,7 +2224,7 @@
     {
       "id": "auto-2026-12-16-simulation-02-i130-i130a-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "表格说明",
@@ -2248,7 +2248,7 @@
     {
       "id": "auto-2026-12-16-simulation-03-i485-basics-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "境内申请",
@@ -2272,7 +2272,7 @@
     {
       "id": "auto-2026-12-16-simulation-04-bona-fide-marriage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "证据准备",
@@ -2296,7 +2296,7 @@
     {
       "id": "auto-2026-12-16-simulation-05-i864-support-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "经济担保",
@@ -2320,7 +2320,7 @@
     {
       "id": "auto-2026-12-16-simulation-06-medical-i693-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "体检材料",
@@ -2344,7 +2344,7 @@
     {
       "id": "auto-2026-12-16-simulation-07-conditional-residence-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "获批结果",
@@ -2368,7 +2368,7 @@
     {
       "id": "auto-2026-12-16-simulation-08-i751-window-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "条件绿卡",
@@ -2392,7 +2392,7 @@
     {
       "id": "auto-2026-12-16-simulation-09-nvc-stage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "境外流程",
@@ -2416,7 +2416,7 @@
     {
       "id": "auto-2026-12-16-simulation-10-f2a-visa-bulletin-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "排期",
@@ -2440,7 +2440,7 @@
     {
       "id": "auto-2026-12-16-simulation-11-interview-prep-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "面谈准备",
@@ -2464,7 +2464,7 @@
     {
       "id": "auto-2026-12-16-simulation-12-address-change-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "案件管理",
@@ -2488,7 +2488,7 @@
     {
       "id": "auto-2026-12-16-simulation-13-forms-edition-fees-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "递交检查",
@@ -2512,7 +2512,7 @@
     {
       "id": "auto-2026-12-16-simulation-14-translation-rule-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "材料翻译",
@@ -2536,7 +2536,7 @@
     {
       "id": "auto-2026-12-16-simulation-15-citizen-spouse-paths-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "申请路径",
@@ -2560,7 +2560,7 @@
     {
       "id": "auto-2026-12-16-simulation-16-i130-i130a-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "表格说明",
@@ -2584,7 +2584,7 @@
     {
       "id": "auto-2026-12-16-simulation-17-i485-basics-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "境内申请",
@@ -2608,7 +2608,7 @@
     {
       "id": "auto-2026-12-16-simulation-18-bona-fide-marriage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "证据准备",
@@ -2632,7 +2632,7 @@
     {
       "id": "auto-2026-12-16-simulation-19-i864-support-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "经济担保",
@@ -2656,7 +2656,7 @@
     {
       "id": "auto-2026-12-16-simulation-20-medical-i693-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "体检材料",
@@ -2680,7 +2680,7 @@
     {
       "id": "auto-2026-12-16-simulation-21-conditional-residence-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "获批结果",
@@ -2704,7 +2704,7 @@
     {
       "id": "auto-2026-12-16-simulation-22-i751-window-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "条件绿卡",
@@ -2728,7 +2728,7 @@
     {
       "id": "auto-2026-12-16-simulation-23-nvc-stage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "境外流程",
@@ -2752,7 +2752,7 @@
     {
       "id": "auto-2026-12-16-simulation-24-f2a-visa-bulletin-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "排期",
@@ -2776,7 +2776,7 @@
     {
       "id": "auto-2026-12-16-simulation-25-interview-prep-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "面谈准备",
@@ -2800,7 +2800,7 @@
     {
       "id": "auto-2026-12-16-simulation-26-address-change-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "案件管理",
@@ -2824,7 +2824,7 @@
     {
       "id": "auto-2026-12-16-simulation-27-forms-edition-fees-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "递交检查",
@@ -2848,7 +2848,7 @@
     {
       "id": "auto-2026-12-16-simulation-28-translation-rule-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "材料翻译",
@@ -2872,7 +2872,7 @@
     {
       "id": "auto-2026-12-16-simulation-29-citizen-spouse-paths-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "申请路径",
@@ -2896,7 +2896,7 @@
     {
       "id": "auto-2026-12-16-simulation-30-i130-i130a-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "模拟提交",
       "category_order": 2,
       "sub_category": "表格说明",
@@ -2920,7 +2920,7 @@
     {
       "id": "auto-2026-12-16-cases-01-citizen-spouse-paths-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "申请路径",
@@ -2944,7 +2944,7 @@
     {
       "id": "auto-2026-12-16-cases-02-i130-i130a-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "表格说明",
@@ -2968,7 +2968,7 @@
     {
       "id": "auto-2026-12-16-cases-03-i485-basics-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "境内申请",
@@ -2992,7 +2992,7 @@
     {
       "id": "auto-2026-12-16-cases-04-bona-fide-marriage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "证据准备",
@@ -3016,7 +3016,7 @@
     {
       "id": "auto-2026-12-16-cases-05-i864-support-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "经济担保",
@@ -3040,7 +3040,7 @@
     {
       "id": "auto-2026-12-16-cases-06-medical-i693-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "体检材料",
@@ -3064,7 +3064,7 @@
     {
       "id": "auto-2026-12-16-cases-07-conditional-residence-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "获批结果",
@@ -3088,7 +3088,7 @@
     {
       "id": "auto-2026-12-16-cases-08-i751-window-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "条件绿卡",
@@ -3112,7 +3112,7 @@
     {
       "id": "auto-2026-12-16-cases-09-nvc-stage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "境外流程",
@@ -3136,7 +3136,7 @@
     {
       "id": "auto-2026-12-16-cases-10-f2a-visa-bulletin-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "排期",
@@ -3160,7 +3160,7 @@
     {
       "id": "auto-2026-12-16-cases-11-interview-prep-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "面谈准备",
@@ -3184,7 +3184,7 @@
     {
       "id": "auto-2026-12-16-cases-12-address-change-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "案件管理",
@@ -3208,7 +3208,7 @@
     {
       "id": "auto-2026-12-16-cases-13-forms-edition-fees-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "递交检查",
@@ -3232,7 +3232,7 @@
     {
       "id": "auto-2026-12-16-cases-14-translation-rule-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "材料翻译",
@@ -3256,7 +3256,7 @@
     {
       "id": "auto-2026-12-16-cases-15-citizen-spouse-paths-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "申请路径",
@@ -3280,7 +3280,7 @@
     {
       "id": "auto-2026-12-16-cases-16-i130-i130a-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "表格说明",
@@ -3304,7 +3304,7 @@
     {
       "id": "auto-2026-12-16-cases-17-i485-basics-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "境内申请",
@@ -3328,7 +3328,7 @@
     {
       "id": "auto-2026-12-16-cases-18-bona-fide-marriage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "证据准备",
@@ -3352,7 +3352,7 @@
     {
       "id": "auto-2026-12-16-cases-19-i864-support-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "经济担保",
@@ -3376,7 +3376,7 @@
     {
       "id": "auto-2026-12-16-cases-20-medical-i693-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "体检材料",
@@ -3400,7 +3400,7 @@
     {
       "id": "auto-2026-12-16-cases-21-conditional-residence-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "获批结果",
@@ -3424,7 +3424,7 @@
     {
       "id": "auto-2026-12-16-cases-22-i751-window-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "条件绿卡",
@@ -3448,7 +3448,7 @@
     {
       "id": "auto-2026-12-16-cases-23-nvc-stage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "境外流程",
@@ -3472,7 +3472,7 @@
     {
       "id": "auto-2026-12-16-cases-24-f2a-visa-bulletin-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "排期",
@@ -3496,7 +3496,7 @@
     {
       "id": "auto-2026-12-16-cases-25-interview-prep-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "面谈准备",
@@ -3520,7 +3520,7 @@
     {
       "id": "auto-2026-12-16-cases-26-address-change-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "案件管理",
@@ -3544,7 +3544,7 @@
     {
       "id": "auto-2026-12-16-cases-27-forms-edition-fees-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "递交检查",
@@ -3568,7 +3568,7 @@
     {
       "id": "auto-2026-12-16-cases-28-translation-rule-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "材料翻译",
@@ -3592,7 +3592,7 @@
     {
       "id": "auto-2026-12-16-cases-29-citizen-spouse-paths-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "申请路径",
@@ -3616,7 +3616,7 @@
     {
       "id": "auto-2026-12-16-cases-30-i130-i130a-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "成功案例",
       "category_order": 3,
       "sub_category": "表格说明",
@@ -3640,7 +3640,7 @@
     {
       "id": "auto-2026-12-16-faq-01-citizen-spouse-paths-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "申请路径",
@@ -3664,7 +3664,7 @@
     {
       "id": "auto-2026-12-16-faq-02-i130-i130a-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "表格说明",
@@ -3688,7 +3688,7 @@
     {
       "id": "auto-2026-12-16-faq-03-i485-basics-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "境内申请",
@@ -3712,7 +3712,7 @@
     {
       "id": "auto-2026-12-16-faq-04-bona-fide-marriage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "证据准备",
@@ -3736,7 +3736,7 @@
     {
       "id": "auto-2026-12-16-faq-05-i864-support-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "经济担保",
@@ -3760,7 +3760,7 @@
     {
       "id": "auto-2026-12-16-faq-06-medical-i693-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "体检材料",
@@ -3784,7 +3784,7 @@
     {
       "id": "auto-2026-12-16-faq-07-conditional-residence-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "获批结果",
@@ -3808,7 +3808,7 @@
     {
       "id": "auto-2026-12-16-faq-08-i751-window-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "条件绿卡",
@@ -3832,7 +3832,7 @@
     {
       "id": "auto-2026-12-16-faq-09-nvc-stage-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "境外流程",
@@ -3856,7 +3856,7 @@
     {
       "id": "auto-2026-12-16-faq-10-f2a-visa-bulletin-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "排期",
@@ -3880,7 +3880,7 @@
     {
       "id": "auto-2026-12-16-faq-11-interview-prep-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "面谈准备",
@@ -3904,7 +3904,7 @@
     {
       "id": "auto-2026-12-16-faq-12-address-change-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "案件管理",
@@ -3928,7 +3928,7 @@
     {
       "id": "auto-2026-12-16-faq-13-forms-edition-fees-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "递交检查",
@@ -3952,7 +3952,7 @@
     {
       "id": "auto-2026-12-16-faq-14-translation-rule-evidence",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "材料翻译",
@@ -3976,7 +3976,7 @@
     {
       "id": "auto-2026-12-16-faq-15-citizen-spouse-paths-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "申请路径",
@@ -4000,7 +4000,7 @@
     {
       "id": "auto-2026-12-16-faq-16-i130-i130a-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "表格说明",
@@ -4024,7 +4024,7 @@
     {
       "id": "auto-2026-12-16-faq-17-i485-basics-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "境内申请",
@@ -4048,7 +4048,7 @@
     {
       "id": "auto-2026-12-16-faq-18-bona-fide-marriage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "证据准备",
@@ -4072,7 +4072,7 @@
     {
       "id": "auto-2026-12-16-faq-19-i864-support-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "经济担保",
@@ -4096,7 +4096,7 @@
     {
       "id": "auto-2026-12-16-faq-20-medical-i693-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "体检材料",
@@ -4120,7 +4120,7 @@
     {
       "id": "auto-2026-12-16-faq-21-conditional-residence-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "获批结果",
@@ -4144,7 +4144,7 @@
     {
       "id": "auto-2026-12-16-faq-22-i751-window-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "条件绿卡",
@@ -4168,7 +4168,7 @@
     {
       "id": "auto-2026-12-16-faq-23-nvc-stage-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "境外流程",
@@ -4192,7 +4192,7 @@
     {
       "id": "auto-2026-12-16-faq-24-f2a-visa-bulletin-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "排期",
@@ -4216,7 +4216,7 @@
     {
       "id": "auto-2026-12-16-faq-25-interview-prep-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "面谈准备",
@@ -4240,7 +4240,7 @@
     {
       "id": "auto-2026-12-16-faq-26-address-change-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "案件管理",
@@ -4264,7 +4264,7 @@
     {
       "id": "auto-2026-12-16-faq-27-forms-edition-fees-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "递交检查",
@@ -4288,7 +4288,7 @@
     {
       "id": "auto-2026-12-16-faq-28-translation-rule-timing",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "材料翻译",
@@ -4312,7 +4312,7 @@
     {
       "id": "auto-2026-12-16-faq-29-citizen-spouse-paths-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "申请路径",
@@ -4336,7 +4336,7 @@
     {
       "id": "auto-2026-12-16-faq-30-i130-i130a-eligibility",
       "date": "2026-12-16",
-      "published_at": "2026-12-16T05:00:41.749459+00:00",
+      "published_at": "2026-12-16T20:15:37.538819+00:00",
       "category": "常见问题",
       "category_order": 4,
       "sub_category": "表格说明",
